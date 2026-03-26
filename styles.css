@@ -1,0 +1,117 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+*/
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+img {
+    width: 100px;
+}
+.hero{
+    background-image: url("/images/senate.jpeg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+    height: 350px;
+}
+.hero-h1{
+    color: white;
+    width: 250px;
+    background-color:#A8DADC ;
+    border-radius: 5px;
+    padding: auto;
+    margin-bottom: 1px;
+
+
+}
+
+.hero-h2{
+    color: white;
+    width: 600px;
+    background-color:#1D3557;
+    border-radius: 5px;
+    padding: 15px 5px ;
+    margin-bottom: 0px;
+}
+.activities{
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    text-align: center;
+    
+}
+.activity{
+    max-width: 250px;
+    margin: 20px;
+}
+.activity img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;   /* makes the image round */
+  object-fit: cover;    /* keeps proportions */
+  margin-bottom: 15px;
+}
+.activity h4 {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+.activity p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+.top {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+.main-activities{
+    background-color: #F1FAEE ;
+    margin-top: 0px;
+    padding-top: 10px;
+}
+
+.guide{
+    display: flex;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 10px;
+    background-color: #457B9D;
+    border-bottom: 5px solid ;
+    margin-top: 50px;
+    border-radius: 5px;
+
+
+}
+.text{
+    margin-left: 30px;
+    align-items: center;
+    text-align: center;
+}
+.guide > img{
+    width: 150px;
+    margin: 5px 0px 10px 30px  ;
+    border-radius: 50%;
+}
+.guide:hover{
+    background: linear-gradient(#457B9D,#026197);
+}
